@@ -90,13 +90,15 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build-from-source.ps1 
 版本：2.0.8。AI去除停枪，随机C行为，主动打连爆，主动放C2，可以成为开花机练习器 对毒优化
 
 
-~~~~
-随机C / 固定C1,2,3,4    断分/不断分 固定点射(1.0)/堆弹(2.0)/追着妖精点射(4.0)新算法
-4.3.0 功能优化 安装照旧 
 
 ~~~~
 通过网盘分享的文件：3.9包.zip
 链接: https://pan.baidu.com/s/1DYXjFGpLtKMQtCUguiI0iA?pwd=q2xc 提取码: q2xc 
 --来自百度网盘超级会员v3的分享
 
+~~~~
+
+~~~~
+随机C / 固定C1,2,3,4    断分/不断分 固定点射(1.0)/堆弹(2.0)/追着妖精点射(4.0)新算法
+4.3.0 功能优化 安装照旧 
 ~~~~
